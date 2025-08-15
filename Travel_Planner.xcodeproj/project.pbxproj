@@ -1,0 +1,782 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		FE3B0AFB2D630ABD005DE91A /* FirebaseAnalytics in Frameworks */ = {isa = PBXBuildFile; productRef = FE3B0AFA2D630ABD005DE91A /* FirebaseAnalytics */; };
+		FE3B0AFD2D630ABD005DE91A /* FirebaseAnalyticsOnDeviceConversion in Frameworks */ = {isa = PBXBuildFile; productRef = FE3B0AFC2D630ABD005DE91A /* FirebaseAnalyticsOnDeviceConversion */; };
+		FE3B0AFF2D630ABD005DE91A /* FirebaseAnalyticsWithoutAdIdSupport in Frameworks */ = {isa = PBXBuildFile; productRef = FE3B0AFE2D630ABD005DE91A /* FirebaseAnalyticsWithoutAdIdSupport */; };
+		FE3B0B012D630ABD005DE91A /* FirebaseAppCheck in Frameworks */ = {isa = PBXBuildFile; productRef = FE3B0B002D630ABD005DE91A /* FirebaseAppCheck */; };
+		FE3B0B032D630ABD005DE91A /* FirebaseAppDistribution-Beta in Frameworks */ = {isa = PBXBuildFile; productRef = FE3B0B022D630ABD005DE91A /* FirebaseAppDistribution-Beta */; };
+		FE3B0B052D630ABD005DE91A /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = FE3B0B042D630ABD005DE91A /* FirebaseAuth */; };
+		FE3B0B072D630ABD005DE91A /* FirebaseAuthCombine-Community in Frameworks */ = {isa = PBXBuildFile; productRef = FE3B0B062D630ABD005DE91A /* FirebaseAuthCombine-Community */; };
+		FE3B0B092D630ABD005DE91A /* FirebaseCore in Frameworks */ = {isa = PBXBuildFile; productRef = FE3B0B082D630ABD005DE91A /* FirebaseCore */; };
+		FE3B0B0B2D630ABD005DE91A /* FirebaseCrashlytics in Frameworks */ = {isa = PBXBuildFile; productRef = FE3B0B0A2D630ABD005DE91A /* FirebaseCrashlytics */; };
+		FE3B0B0D2D630ABD005DE91A /* FirebaseDatabase in Frameworks */ = {isa = PBXBuildFile; productRef = FE3B0B0C2D630ABD005DE91A /* FirebaseDatabase */; };
+		FE3B0B0F2D630ABD005DE91A /* FirebaseDynamicLinks in Frameworks */ = {isa = PBXBuildFile; productRef = FE3B0B0E2D630ABD005DE91A /* FirebaseDynamicLinks */; };
+		FE3B0B112D630ABD005DE91A /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = FE3B0B102D630ABD005DE91A /* FirebaseFirestore */; };
+		FE3B0B132D630ABD005DE91A /* FirebaseFirestoreCombine-Community in Frameworks */ = {isa = PBXBuildFile; productRef = FE3B0B122D630ABD005DE91A /* FirebaseFirestoreCombine-Community */; };
+		FE3B0B152D630ABD005DE91A /* FirebaseFunctions in Frameworks */ = {isa = PBXBuildFile; productRef = FE3B0B142D630ABD005DE91A /* FirebaseFunctions */; };
+		FE3B0B172D630ABD005DE91A /* FirebaseFunctionsCombine-Community in Frameworks */ = {isa = PBXBuildFile; productRef = FE3B0B162D630ABD005DE91A /* FirebaseFunctionsCombine-Community */; };
+		FE3B0B192D630ABD005DE91A /* FirebaseInAppMessaging-Beta in Frameworks */ = {isa = PBXBuildFile; productRef = FE3B0B182D630ABD005DE91A /* FirebaseInAppMessaging-Beta */; };
+		FE3B0B1B2D630ABD005DE91A /* FirebaseInstallations in Frameworks */ = {isa = PBXBuildFile; productRef = FE3B0B1A2D630ABD005DE91A /* FirebaseInstallations */; };
+		FE3B0B1D2D630ABD005DE91A /* FirebaseMLModelDownloader in Frameworks */ = {isa = PBXBuildFile; productRef = FE3B0B1C2D630ABD005DE91A /* FirebaseMLModelDownloader */; };
+		FE3B0B1F2D630ABD005DE91A /* FirebaseMessaging in Frameworks */ = {isa = PBXBuildFile; productRef = FE3B0B1E2D630ABD005DE91A /* FirebaseMessaging */; };
+		FE3B0B212D630ABD005DE91A /* FirebasePerformance in Frameworks */ = {isa = PBXBuildFile; productRef = FE3B0B202D630ABD005DE91A /* FirebasePerformance */; };
+		FE3B0B232D630ABD005DE91A /* FirebaseRemoteConfig in Frameworks */ = {isa = PBXBuildFile; productRef = FE3B0B222D630ABD005DE91A /* FirebaseRemoteConfig */; };
+		FE3B0B252D630ABD005DE91A /* FirebaseStorage in Frameworks */ = {isa = PBXBuildFile; productRef = FE3B0B242D630ABD005DE91A /* FirebaseStorage */; };
+		FE3B0B272D630ABD005DE91A /* FirebaseStorageCombine-Community in Frameworks */ = {isa = PBXBuildFile; productRef = FE3B0B262D630ABD005DE91A /* FirebaseStorageCombine-Community */; };
+		FE3B0B292D630ABD005DE91A /* FirebaseVertexAI in Frameworks */ = {isa = PBXBuildFile; productRef = FE3B0B282D630ABD005DE91A /* FirebaseVertexAI */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		FE7290B72D51FCFA0090D40E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = FE7290952D51FCF70090D40E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = FE72909C2D51FCF70090D40E;
+			remoteInfo = Travel_Planner;
+		};
+		FE7290C12D51FCFA0090D40E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = FE7290952D51FCF70090D40E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = FE72909C2D51FCF70090D40E;
+			remoteInfo = Travel_Planner;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		FE72909D2D51FCF80090D40E /* Travel_Planner.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Travel_Planner.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		FE7290B62D51FCFA0090D40E /* Travel_PlannerTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = Travel_PlannerTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		FE7290C02D51FCFA0090D40E /* Travel_PlannerUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = Travel_PlannerUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		FE7290C82D51FCFA0090D40E /* Exceptions for "Travel_Planner" folder in "Travel_Planner" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = FE72909C2D51FCF70090D40E /* Travel_Planner */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		FE72909F2D51FCF80090D40E /* Travel_Planner */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				FE7290C82D51FCFA0090D40E /* Exceptions for "Travel_Planner" folder in "Travel_Planner" target */,
+			);
+			path = Travel_Planner;
+			sourceTree = "<group>";
+		};
+		FE7290B92D51FCFA0090D40E /* Travel_PlannerTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Travel_PlannerTests;
+			sourceTree = "<group>";
+		};
+		FE7290C32D51FCFA0090D40E /* Travel_PlannerUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Travel_PlannerUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		FE72909A2D51FCF70090D40E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FE3B0B132D630ABD005DE91A /* FirebaseFirestoreCombine-Community in Frameworks */,
+				FE3B0B292D630ABD005DE91A /* FirebaseVertexAI in Frameworks */,
+				FE3B0B152D630ABD005DE91A /* FirebaseFunctions in Frameworks */,
+				FE3B0B212D630ABD005DE91A /* FirebasePerformance in Frameworks */,
+				FE3B0B272D630ABD005DE91A /* FirebaseStorageCombine-Community in Frameworks */,
+				FE3B0B232D630ABD005DE91A /* FirebaseRemoteConfig in Frameworks */,
+				FE3B0B0D2D630ABD005DE91A /* FirebaseDatabase in Frameworks */,
+				FE3B0B0F2D630ABD005DE91A /* FirebaseDynamicLinks in Frameworks */,
+				FE3B0B012D630ABD005DE91A /* FirebaseAppCheck in Frameworks */,
+				FE3B0B052D630ABD005DE91A /* FirebaseAuth in Frameworks */,
+				FE3B0AFB2D630ABD005DE91A /* FirebaseAnalytics in Frameworks */,
+				FE3B0B112D630ABD005DE91A /* FirebaseFirestore in Frameworks */,
+				FE3B0B1F2D630ABD005DE91A /* FirebaseMessaging in Frameworks */,
+				FE3B0B1B2D630ABD005DE91A /* FirebaseInstallations in Frameworks */,
+				FE3B0B172D630ABD005DE91A /* FirebaseFunctionsCombine-Community in Frameworks */,
+				FE3B0B032D630ABD005DE91A /* FirebaseAppDistribution-Beta in Frameworks */,
+				FE3B0AFF2D630ABD005DE91A /* FirebaseAnalyticsWithoutAdIdSupport in Frameworks */,
+				FE3B0B192D630ABD005DE91A /* FirebaseInAppMessaging-Beta in Frameworks */,
+				FE3B0B072D630ABD005DE91A /* FirebaseAuthCombine-Community in Frameworks */,
+				FE3B0B0B2D630ABD005DE91A /* FirebaseCrashlytics in Frameworks */,
+				FE3B0B1D2D630ABD005DE91A /* FirebaseMLModelDownloader in Frameworks */,
+				FE3B0B252D630ABD005DE91A /* FirebaseStorage in Frameworks */,
+				FE3B0B092D630ABD005DE91A /* FirebaseCore in Frameworks */,
+				FE3B0AFD2D630ABD005DE91A /* FirebaseAnalyticsOnDeviceConversion in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FE7290B32D51FCFA0090D40E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FE7290BD2D51FCFA0090D40E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		FE7290942D51FCF70090D40E = {
+			isa = PBXGroup;
+			children = (
+				FE72909F2D51FCF80090D40E /* Travel_Planner */,
+				FE7290B92D51FCFA0090D40E /* Travel_PlannerTests */,
+				FE7290C32D51FCFA0090D40E /* Travel_PlannerUITests */,
+				FE72909E2D51FCF80090D40E /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		FE72909E2D51FCF80090D40E /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				FE72909D2D51FCF80090D40E /* Travel_Planner.app */,
+				FE7290B62D51FCFA0090D40E /* Travel_PlannerTests.xctest */,
+				FE7290C02D51FCFA0090D40E /* Travel_PlannerUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		FE72909C2D51FCF70090D40E /* Travel_Planner */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FE7290C92D51FCFA0090D40E /* Build configuration list for PBXNativeTarget "Travel_Planner" */;
+			buildPhases = (
+				FE7290992D51FCF70090D40E /* Sources */,
+				FE72909A2D51FCF70090D40E /* Frameworks */,
+				FE72909B2D51FCF70090D40E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				FE72909F2D51FCF80090D40E /* Travel_Planner */,
+			);
+			name = Travel_Planner;
+			packageProductDependencies = (
+				FE3B0AFA2D630ABD005DE91A /* FirebaseAnalytics */,
+				FE3B0AFC2D630ABD005DE91A /* FirebaseAnalyticsOnDeviceConversion */,
+				FE3B0AFE2D630ABD005DE91A /* FirebaseAnalyticsWithoutAdIdSupport */,
+				FE3B0B002D630ABD005DE91A /* FirebaseAppCheck */,
+				FE3B0B022D630ABD005DE91A /* FirebaseAppDistribution-Beta */,
+				FE3B0B042D630ABD005DE91A /* FirebaseAuth */,
+				FE3B0B062D630ABD005DE91A /* FirebaseAuthCombine-Community */,
+				FE3B0B082D630ABD005DE91A /* FirebaseCore */,
+				FE3B0B0A2D630ABD005DE91A /* FirebaseCrashlytics */,
+				FE3B0B0C2D630ABD005DE91A /* FirebaseDatabase */,
+				FE3B0B0E2D630ABD005DE91A /* FirebaseDynamicLinks */,
+				FE3B0B102D630ABD005DE91A /* FirebaseFirestore */,
+				FE3B0B122D630ABD005DE91A /* FirebaseFirestoreCombine-Community */,
+				FE3B0B142D630ABD005DE91A /* FirebaseFunctions */,
+				FE3B0B162D630ABD005DE91A /* FirebaseFunctionsCombine-Community */,
+				FE3B0B182D630ABD005DE91A /* FirebaseInAppMessaging-Beta */,
+				FE3B0B1A2D630ABD005DE91A /* FirebaseInstallations */,
+				FE3B0B1C2D630ABD005DE91A /* FirebaseMLModelDownloader */,
+				FE3B0B1E2D630ABD005DE91A /* FirebaseMessaging */,
+				FE3B0B202D630ABD005DE91A /* FirebasePerformance */,
+				FE3B0B222D630ABD005DE91A /* FirebaseRemoteConfig */,
+				FE3B0B242D630ABD005DE91A /* FirebaseStorage */,
+				FE3B0B262D630ABD005DE91A /* FirebaseStorageCombine-Community */,
+				FE3B0B282D630ABD005DE91A /* FirebaseVertexAI */,
+			);
+			productName = Travel_Planner;
+			productReference = FE72909D2D51FCF80090D40E /* Travel_Planner.app */;
+			productType = "com.apple.product-type.application";
+		};
+		FE7290B52D51FCFA0090D40E /* Travel_PlannerTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FE7290CE2D51FCFA0090D40E /* Build configuration list for PBXNativeTarget "Travel_PlannerTests" */;
+			buildPhases = (
+				FE7290B22D51FCFA0090D40E /* Sources */,
+				FE7290B32D51FCFA0090D40E /* Frameworks */,
+				FE7290B42D51FCFA0090D40E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				FE7290B82D51FCFA0090D40E /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				FE7290B92D51FCFA0090D40E /* Travel_PlannerTests */,
+			);
+			name = Travel_PlannerTests;
+			packageProductDependencies = (
+			);
+			productName = Travel_PlannerTests;
+			productReference = FE7290B62D51FCFA0090D40E /* Travel_PlannerTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		FE7290BF2D51FCFA0090D40E /* Travel_PlannerUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FE7290D12D51FCFA0090D40E /* Build configuration list for PBXNativeTarget "Travel_PlannerUITests" */;
+			buildPhases = (
+				FE7290BC2D51FCFA0090D40E /* Sources */,
+				FE7290BD2D51FCFA0090D40E /* Frameworks */,
+				FE7290BE2D51FCFA0090D40E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				FE7290C22D51FCFA0090D40E /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				FE7290C32D51FCFA0090D40E /* Travel_PlannerUITests */,
+			);
+			name = Travel_PlannerUITests;
+			packageProductDependencies = (
+			);
+			productName = Travel_PlannerUITests;
+			productReference = FE7290C02D51FCFA0090D40E /* Travel_PlannerUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		FE7290952D51FCF70090D40E /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1610;
+				LastUpgradeCheck = 1610;
+				TargetAttributes = {
+					FE72909C2D51FCF70090D40E = {
+						CreatedOnToolsVersion = 16.1;
+					};
+					FE7290B52D51FCFA0090D40E = {
+						CreatedOnToolsVersion = 16.1;
+						TestTargetID = FE72909C2D51FCF70090D40E;
+					};
+					FE7290BF2D51FCFA0090D40E = {
+						CreatedOnToolsVersion = 16.1;
+						TestTargetID = FE72909C2D51FCF70090D40E;
+					};
+				};
+			};
+			buildConfigurationList = FE7290982D51FCF70090D40E /* Build configuration list for PBXProject "Travel_Planner" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = FE7290942D51FCF70090D40E;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				FE3B0AF92D630ABD005DE91A /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = FE72909E2D51FCF80090D40E /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				FE72909C2D51FCF70090D40E /* Travel_Planner */,
+				FE7290B52D51FCFA0090D40E /* Travel_PlannerTests */,
+				FE7290BF2D51FCFA0090D40E /* Travel_PlannerUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		FE72909B2D51FCF70090D40E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FE7290B42D51FCFA0090D40E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FE7290BE2D51FCFA0090D40E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		FE7290992D51FCF70090D40E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FE7290B22D51FCFA0090D40E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FE7290BC2D51FCFA0090D40E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		FE7290B82D51FCFA0090D40E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = FE72909C2D51FCF70090D40E /* Travel_Planner */;
+			targetProxy = FE7290B72D51FCFA0090D40E /* PBXContainerItemProxy */;
+		};
+		FE7290C22D51FCFA0090D40E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = FE72909C2D51FCF70090D40E /* Travel_Planner */;
+			targetProxy = FE7290C12D51FCFA0090D40E /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		FE7290CA2D51FCFA0090D40E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = HM3GM2LSW2;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Travel_Planner/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "HCT.Travel-Planner";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		FE7290CB2D51FCFA0090D40E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = HM3GM2LSW2;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Travel_Planner/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "HCT.Travel-Planner";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		FE7290CC2D51FCFA0090D40E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.1;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		FE7290CD2D51FCFA0090D40E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.1;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		FE7290CF2D51FCFA0090D40E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.1;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "HCT.Travel-PlannerTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Travel_Planner.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Travel_Planner";
+			};
+			name = Debug;
+		};
+		FE7290D02D51FCFA0090D40E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.1;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "HCT.Travel-PlannerTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Travel_Planner.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Travel_Planner";
+			};
+			name = Release;
+		};
+		FE7290D22D51FCFA0090D40E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "HCT.Travel-PlannerUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Travel_Planner;
+			};
+			name = Debug;
+		};
+		FE7290D32D51FCFA0090D40E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "HCT.Travel-PlannerUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Travel_Planner;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		FE7290982D51FCF70090D40E /* Build configuration list for PBXProject "Travel_Planner" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FE7290CC2D51FCFA0090D40E /* Debug */,
+				FE7290CD2D51FCFA0090D40E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FE7290C92D51FCFA0090D40E /* Build configuration list for PBXNativeTarget "Travel_Planner" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FE7290CA2D51FCFA0090D40E /* Debug */,
+				FE7290CB2D51FCFA0090D40E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FE7290CE2D51FCFA0090D40E /* Build configuration list for PBXNativeTarget "Travel_PlannerTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FE7290CF2D51FCFA0090D40E /* Debug */,
+				FE7290D02D51FCFA0090D40E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FE7290D12D51FCFA0090D40E /* Build configuration list for PBXNativeTarget "Travel_PlannerUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FE7290D22D51FCFA0090D40E /* Debug */,
+				FE7290D32D51FCFA0090D40E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		FE3B0AF92D630ABD005DE91A /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 11.8.1;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		FE3B0AFA2D630ABD005DE91A /* FirebaseAnalytics */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = FE3B0AF92D630ABD005DE91A /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAnalytics;
+		};
+		FE3B0AFC2D630ABD005DE91A /* FirebaseAnalyticsOnDeviceConversion */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = FE3B0AF92D630ABD005DE91A /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAnalyticsOnDeviceConversion;
+		};
+		FE3B0AFE2D630ABD005DE91A /* FirebaseAnalyticsWithoutAdIdSupport */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = FE3B0AF92D630ABD005DE91A /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAnalyticsWithoutAdIdSupport;
+		};
+		FE3B0B002D630ABD005DE91A /* FirebaseAppCheck */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = FE3B0AF92D630ABD005DE91A /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAppCheck;
+		};
+		FE3B0B022D630ABD005DE91A /* FirebaseAppDistribution-Beta */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = FE3B0AF92D630ABD005DE91A /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = "FirebaseAppDistribution-Beta";
+		};
+		FE3B0B042D630ABD005DE91A /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = FE3B0AF92D630ABD005DE91A /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+		FE3B0B062D630ABD005DE91A /* FirebaseAuthCombine-Community */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = FE3B0AF92D630ABD005DE91A /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = "FirebaseAuthCombine-Community";
+		};
+		FE3B0B082D630ABD005DE91A /* FirebaseCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = FE3B0AF92D630ABD005DE91A /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseCore;
+		};
+		FE3B0B0A2D630ABD005DE91A /* FirebaseCrashlytics */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = FE3B0AF92D630ABD005DE91A /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseCrashlytics;
+		};
+		FE3B0B0C2D630ABD005DE91A /* FirebaseDatabase */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = FE3B0AF92D630ABD005DE91A /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseDatabase;
+		};
+		FE3B0B0E2D630ABD005DE91A /* FirebaseDynamicLinks */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = FE3B0AF92D630ABD005DE91A /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseDynamicLinks;
+		};
+		FE3B0B102D630ABD005DE91A /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = FE3B0AF92D630ABD005DE91A /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestore;
+		};
+		FE3B0B122D630ABD005DE91A /* FirebaseFirestoreCombine-Community */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = FE3B0AF92D630ABD005DE91A /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = "FirebaseFirestoreCombine-Community";
+		};
+		FE3B0B142D630ABD005DE91A /* FirebaseFunctions */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = FE3B0AF92D630ABD005DE91A /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFunctions;
+		};
+		FE3B0B162D630ABD005DE91A /* FirebaseFunctionsCombine-Community */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = FE3B0AF92D630ABD005DE91A /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = "FirebaseFunctionsCombine-Community";
+		};
+		FE3B0B182D630ABD005DE91A /* FirebaseInAppMessaging-Beta */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = FE3B0AF92D630ABD005DE91A /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = "FirebaseInAppMessaging-Beta";
+		};
+		FE3B0B1A2D630ABD005DE91A /* FirebaseInstallations */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = FE3B0AF92D630ABD005DE91A /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseInstallations;
+		};
+		FE3B0B1C2D630ABD005DE91A /* FirebaseMLModelDownloader */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = FE3B0AF92D630ABD005DE91A /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseMLModelDownloader;
+		};
+		FE3B0B1E2D630ABD005DE91A /* FirebaseMessaging */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = FE3B0AF92D630ABD005DE91A /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseMessaging;
+		};
+		FE3B0B202D630ABD005DE91A /* FirebasePerformance */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = FE3B0AF92D630ABD005DE91A /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebasePerformance;
+		};
+		FE3B0B222D630ABD005DE91A /* FirebaseRemoteConfig */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = FE3B0AF92D630ABD005DE91A /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseRemoteConfig;
+		};
+		FE3B0B242D630ABD005DE91A /* FirebaseStorage */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = FE3B0AF92D630ABD005DE91A /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseStorage;
+		};
+		FE3B0B262D630ABD005DE91A /* FirebaseStorageCombine-Community */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = FE3B0AF92D630ABD005DE91A /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = "FirebaseStorageCombine-Community";
+		};
+		FE3B0B282D630ABD005DE91A /* FirebaseVertexAI */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = FE3B0AF92D630ABD005DE91A /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseVertexAI;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = FE7290952D51FCF70090D40E /* Project object */;
+}
